@@ -52,4 +52,11 @@ fun TampilData(
                     )
             )
         }
-    )
+    ){ isiRuang ->
+
+        Column(
+            modifier = Modifier.padding(isiRuang),
+            verticalArrangement = Arrangement.spacedBy(
+                dimensionResource(id = R.dimen.padding_small)
+            )
+        )
