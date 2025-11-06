@@ -88,4 +88,9 @@ fun FormIsian(
             Button(
                 modifier = Modifier.fillMaxWidth(1f),
                 onClick = OnSubmitBtnClick
-            )
+            ){
+                Text(stringResource(id = R.string.submit))
+            }
+        }
+    }
+}
